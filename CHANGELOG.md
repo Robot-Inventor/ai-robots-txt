@@ -1,5 +1,11 @@
 # @robot-inventor/ai-robots-txt
 
+## 0.20.0
+
+### Minor Changes
+
+- [#151](https://github.com/Robot-Inventor/ai-robots-txt/pull/151) [`f299ab5`](https://github.com/Robot-Inventor/ai-robots-txt/commit/f299ab522c81710001e8c3d54c888ba1c6a5da8a) Thanks [@github-actions](https://github.com/apps/github-actions)! - feat: update ai.robots.txt (2026-11-30)
+
 ## 0.19.0
 
 ### Minor Changes

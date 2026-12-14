@@ -26,10 +26,10 @@
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "lint": "oxlint --type-check src scripts",
-    "update": "node ./scripts/download.ts",
+    "update": "bun ./scripts/download.ts",
     "build": "tsrs -p tsconfig.build.json",
     "ci:version": "changeset version",
-    "ci:publish": "npm run build && changeset publish"
+    "ci:publish": "bun run build && changeset publish"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^2.0.1",

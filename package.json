@@ -25,9 +25,9 @@
   "scripts": {
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "oxlint src scripts",
+    "lint": "oxlint --type-check src scripts",
     "update": "node ./scripts/download.ts",
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsrs -p tsconfig.build.json",
     "ci:version": "changeset version",
     "ci:publish": "npm run build && changeset publish"
   },
@@ -39,6 +39,6 @@
     "@types/node": "^26.5.5",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.83.0",
-    "typescript": "^7.0.0"
+    "tsrs": "^7.1.0-rc.4"
   }
 }
